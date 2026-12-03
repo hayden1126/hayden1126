@@ -10,7 +10,7 @@ I build **grounded** AI systems and do ML research in computational biology. Ope
 
 ## Building
 
-- **Project Capella** (co-founder and founding engineer): a pre-launch fintech-education startup. I lead engineering on Vulcan, the CMS our writers build lessons in: 400+ releases in 9 weeks, and an MCP server where every call runs under Postgres row-level security.
+- **Project Capella** (co-founder and founding engineer): a pre-launch fintech-education startup. I lead engineering on Vulcan, the CMS our writers build lessons in: 700 releases in 12 weeks, and an MCP server through which writers' AI assistants suggest lesson edits, every call under Postgres row-level security.
 
 ## Summer 2026
 
